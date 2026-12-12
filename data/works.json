@@ -26,7 +26,7 @@
     "badgeType": "soon",
     "description": "NASに保存しているアニメをTV・スマホで見やすく便利にするアプリ",
     "tags": ["Android", "Kotlin", "Jetpack Compose","便利ツール"],
-    "url": "AniNas/",
+    "url": "AniNAS/",
     "clickable": true
   },
   {
