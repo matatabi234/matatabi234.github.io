@@ -19,5 +19,12 @@
     "handle": "公開準備",
     "url": "SakuAtsu",
     "external": true
+  },
+  {
+    "icon": "📺",
+    "name": "AniNAS",
+    "handle": "非公開",
+    "url": "AniNas/",
+    "external": false
   }
 ]

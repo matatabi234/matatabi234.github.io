@@ -20,6 +20,16 @@
     "clickable": true
   },
   {
+    "title": "AniNAS",
+    "icon": "📺",
+    "badge": "非公開",
+    "badgeType": "soon",
+    "description": "NASに保存しているアニメをTV・スマホで見やすく便利にするアプリ",
+    "tags": ["Android", "Kotlin", "Jetpack Compose","便利ツール"],
+    "url": "AniNas/",
+    "clickable": true
+  },
+  {
     "title": "Next Project",
     "icon": "🎮",
     "badge": "Coming Soon",
